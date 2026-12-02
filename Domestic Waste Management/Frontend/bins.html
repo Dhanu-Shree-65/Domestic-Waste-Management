@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nearby Bins | EcoWaste</title>
+<link rel="stylesheet" href="css/style.css"><script src="js/icons.js"></script></head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+<div class="bins-hero"><div><span class="eyebrow">SMART DISPOSAL FINDER</span><h1>Find the right place for every item.</h1><p class="welcome">Discover nearby collection points and dispose of your waste responsibly.</p><div class="bin-actions"><button class="btn" id="locateBtn"><span data-icon="pin"></span>Use my location</button><span class="location-note" id="locationNote">Showing collection points near you</span></div></div><div class="bin-hero-art"><div class="map-pin">⌖</div><span class="map-dot dot-one"></span><span class="map-dot dot-two"></span><span class="map-dot dot-three"></span></div></div>
+<div class="bin-summary"><div><strong id="binCount">0</strong><span>collection points</span></div><div><strong id="openCount">0</strong><span>available now</span></div><div><strong id="nearestDistance">—</strong><span>nearest point</span></div></div>
+<div class="bin-toolbar"><div><h2>Nearby collection points</h2><p>Choose a point based on distance and waste type.</p></div><select class="select" id="binFilter"><option value="all">All waste types</option><option value="Organic">Organic waste</option><option value="Recyclable">Recyclable waste</option><option value="Dry">Dry waste</option><option value="Mixed">Mixed waste</option></select></div>
+<div class="bin-layout"><div class="bin-map"><div class="map-grid"></div><span class="map-road road-a"></span><span class="map-road road-b"></span><span class="map-road road-c"></span><div class="map-label label-a">MG Road</div><div class="map-label label-b">Indiranagar</div><div class="map-label label-c">Ulsoor Lake</div><div class="map-you">You are here</div><div id="mapPins"></div></div><div class="cards3 bin-grid" id="binGrid"></div></div>
+    </main>
+  </div>
+</div>
+<script src="js/config.js"></script><script src="js/auth.js"></script><script src="js/mock.js"></script><script src="js/api.js"></script><script src="js/layout.js"></script>
+<script src="js/bins.js"></script>
+</body></html>

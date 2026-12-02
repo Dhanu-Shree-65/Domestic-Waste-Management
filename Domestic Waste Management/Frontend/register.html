@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Register | EcoWaste</title>
+<link rel="stylesheet" href="css/style.css"><script src="js/icons.js"></script></head>
+<body class="auth-page">
+<form class="auth-card" id="regForm" novalidate>
+  <a class="brand" href="index.html"><script>document.write(LOGO_SVG)</script>EcoWaste</a>
+  <h1>Create Account</h1><p class="lead">Join EcoWaste to make a greener future</p>
+  <div class="alert" id="alert"></div>
+  <div class="field"><label>Full Name</label><div class="input plain"><input id="name" placeholder="Enter your full name" autocomplete="name"></div><div class="err" id="eName"></div></div>
+  <div class="field"><label>Email Address</label><div class="input plain"><input type="email" id="email" placeholder="Enter your email" autocomplete="email"></div><div class="err" id="eEmail"></div></div>
+  <div class="field"><label>Password</label><div class="input plain"><input type="password" id="password" placeholder="Create a password" autocomplete="new-password"><button type="button" class="eye" data-icon="eye" aria-label="Show password"></button></div><div class="err" id="ePass"></div></div>
+  <div class="field"><label>Confirm Password</label><div class="input plain"><input type="password" id="confirm" placeholder="Confirm your password" autocomplete="new-password"><button type="button" class="eye" data-icon="eye" aria-label="Show password"></button></div><div class="err" id="eConf"></div></div>
+  <button class="btn block" id="submit">Register</button>
+  <p class="auth-foot">Already have an account? <a class="link" href="login.html">Login here</a></p>
+</form>
+<script src="js/config.js"></script><script src="js/auth.js"></script><script src="js/mock.js"></script><script src="js/api.js"></script><script src="js/register.js"></script>
+</body></html>

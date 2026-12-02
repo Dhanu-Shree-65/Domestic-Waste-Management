@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic[email]
+python-multipart
+passlib[bcrypt]
+bcrypt<4.1
+python-jose[cryptography]
+python-dotenv
+pillow
+opencv-python
+numpy
+scikit-learn
+joblib
+torch>=2.9
+transformers>=4.50,<5
+safetensors

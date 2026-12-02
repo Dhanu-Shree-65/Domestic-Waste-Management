@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard | EcoWaste</title>
+<link rel="stylesheet" href="css/style.css"><script src="js/icons.js"></script></head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+<h1>Dashboard</h1><p class="welcome" id="welcome">Welcome back! Let's keep our environment clean.</p>
+<div class="stats">
+ <div class="stat"><div class="ico green" data-icon="recycle"></div><div><b id="sTotal">-</b><span>Items Classified</span></div></div>
+ <div class="stat"><div class="ico blue" data-icon="clock"></div><div><b id="sWeek">-</b><span>This Week</span></div></div>
+ <div class="stat"><div class="ico amber" data-icon="leaf"></div><div><b id="sRec">-</b><span>Recyclable</span></div></div>
+ <div class="stat"><div class="ico red" data-icon="trash"></div><div><b id="sNon">-</b><span>Non-Recyclable</span></div></div>
+</div>
+<div class="grid2"><div class="card"><h3>Classify Waste</h3><p style="font-size:.85rem;color:var(--muted)">Upload an image or use camera to identify waste.</p>
+<div class="drop" id="dropZone"><span data-icon="upload"></span><p>Drag &amp; drop an image here</p><p style="color:var(--muted);margin:0">or</p>
+<div class="btns"><button class="btn sm" id="uploadBtn"><span data-icon="upload"></span>Upload Image</button><button class="btn light sm" id="cameraBtn"><span data-icon="camera"></span>Use Camera</button></div></div>
+<input type="file" id="fileInput" accept="image/png,image/jpeg" hidden><p class="hint">Supports: JPG, PNG, JPEG (Max 5MB)</p></div>
+<div class="card"><div class="head"><h3>Recent Classifications</h3><a href="history.html">View All</a></div><div class="list" id="recent"></div></div></div>
+    </main>
+  </div>
+</div>
+<script src="js/config.js"></script><script src="js/auth.js"></script><script src="js/mock.js"></script><script src="js/api.js"></script><script src="js/layout.js"></script><script src="js/uploader.js"></script>
+<script src="js/dashboard.js"></script>
+</body></html>

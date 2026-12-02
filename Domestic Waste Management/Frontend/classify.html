@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Classify Waste | EcoWaste</title>
+<link rel="stylesheet" href="css/style.css"><script src="js/icons.js"></script></head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+<h1>Sort Waste Items</h1><p class="welcome">The AI looks for multiple visible items and sorts each into Wet/Organic, Dry/Recyclable, E-Waste, or Hazardous/Sanitary.</p>
+<div class="classifier-status card" id="classifierStatus"><div class="status-pulse"></div><div><b id="modelCount">Loading object detector...</b><p id="modelDescription">Checking the local object detector.</p></div><span class="status-chip" id="modelState">CHECKING</span></div>
+<div class="grid2"><div class="card"><h3>Classify Waste</h3><p style="font-size:.85rem;color:var(--muted)">Upload an image or use your camera to detect visible waste items.</p>
+<div class="drop" id="dropZone"><span data-icon="upload"></span><p>Drag &amp; drop an image here</p><p style="color:var(--muted);margin:0">or</p>
+<div class="btns"><button class="btn sm" id="uploadBtn"><span data-icon="upload"></span>Upload Image</button><button class="btn light sm" id="cameraBtn"><span data-icon="camera"></span>Use Camera</button><button class="btn live-btn sm" id="liveBtn"><span data-icon="camera"></span>Live AI</button></div></div>
+<input type="file" id="fileInput" accept="image/png,image/jpeg" hidden><p class="hint">Supports: JPG, PNG, JPEG (Max 10MB)</p></div>
+<div class="card"><h3>Tips for best results</h3><ul class="tips"><li>Use good lighting and keep items in focus</li><li>Spread items apart so the detector can distinguish them</li><li>Keep the camera steady and show the whole item</li><li>Check uncertain results before disposal; local recycling rules vary</li></ul></div></div>
+    </main>
+  </div>
+</div>
+<script src="js/config.js"></script><script src="js/auth.js"></script><script src="js/mock.js"></script><script src="js/api.js"></script><script src="js/layout.js"></script><script src="js/uploader.js"></script>
+<script src="js/classify.js"></script>
+</body></html>

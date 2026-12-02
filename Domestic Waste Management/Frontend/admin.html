@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Dashboard | EcoWaste</title>
+<link rel="stylesheet" href="css/style.css"><script src="js/icons.js"></script></head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+<h1>Admin Dashboard</h1><p class="welcome">Overview of system activity</p>
+<div class="stats">
+ <div class="stat"><div class="ico green" data-icon="recycle"></div><div><b id="aTotal">-</b><span>Total Classifications</span></div></div>
+ <div class="stat"><div class="ico blue" data-icon="users"></div><div><b id="aUsers">-</b><span>Users</span></div></div>
+ <div class="stat"><div class="ico amber" data-icon="leaf"></div><div><b id="aRec">-</b><span>Recyclable</span></div></div>
+ <div class="stat"><div class="ico red" data-icon="trash"></div><div><b id="aNon">-</b><span>Non-Recyclable</span></div></div>
+</div>
+<div class="card" style="margin-bottom:22px"><h3>Classification Statistics</h3><div class="legend"><span><i style="background:#16a34a"></i>Degradable</span><span><i style="background:#e5484d"></i>Non-Degradable</span></div><canvas id="chart" height="260"></canvas></div>
+<div class="grid2"><div class="card"><div class="head"><h3>Recent Users</h3><a href="admin-users.html">View All</a></div><div class="list" id="aRecentUsers"></div></div>
+<div class="card"><div class="head"><h3>Recent Classifications</h3><a href="admin-classifications.html">View All</a></div><div class="list" id="aRecentCls"></div></div></div>
+    </main>
+  </div>
+</div>
+<script src="js/config.js"></script><script src="js/auth.js"></script><script src="js/mock.js"></script><script src="js/api.js"></script><script src="js/layout.js"></script>
+<script src="js/admin.js"></script>
+</body></html>
